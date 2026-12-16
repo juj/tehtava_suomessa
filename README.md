@@ -5,7 +5,7 @@
 
 # Tehtävä Suomessa, James Bond
 
-Tämä repositorio sisältää Miikka Taurenin Commodore 64 -suomipelin ***Tehtävä Suomessa, James Bond*** arkistoituja tallenteita omilta C64-kaseteiltani.
+Tämä repositorio sisältää John Gardnerin James Bond -kirjaan perustuvan Miikka Taurenin Commodore 64 -suomipelin ***Tehtävä Suomessa, James Bond*** arkistoituja tallenteita omilta C64-kaseteiltani.
 
 <p align='center'>
   <img src="img/bond-etukansi.png" alt="bond-etukansi" width="300">
