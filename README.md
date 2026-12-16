@@ -4,7 +4,7 @@ Tämä repositorio sisältää Miikka Taurenin Commodore 64 -suomipelin ***Teht�
 
 Lue koko tarina [Skrolli 2026.4](https://skrolli.fi/) -lehteen kirjoitetusta jutusta.
 
-## `KASETTI 15`
+## 1. `KASETTI 15`
 
 Pelin `KASETTI 15` -versio on suurella todennäköisyydellä pelin alkuperäinen Miikka Taurenin kehittämä versio.
 
@@ -17,7 +17,7 @@ Pelissä on kaksi kriittistä bugia, jotka aiheuttavat pelin sisäisen tilan sek
 - Aina kun syötät komennon `BENSIINIASEMA`lla, paina tämän jälkeen kerran `I`-näppäintä.
 - Vältä syöttämästä komentoa `KATSO` kun tulet `TIENRISTEYS`-ruutuun. Komento vastaisi `TIELLA ON KYLTTI`.
 
-## `NAUHA 22`
+## 2. `NAUHA 22`
 
 Pelin `NAUHA 22` -tallenne on Jani Niskasen tekemä muokkaus alkuperäisestä pelistä.
 
@@ -25,7 +25,7 @@ Pelin `NAUHA 22` -tallenne on Jani Niskasen tekemä muokkaus alkuperäisestä pe
 - Lataa [NAUHA 22.PRG](nauha_22.prg).
 - Lataa [NAUHA 22.SEQ](nauha_22.seq).
 
-## Kasettilamerien hostaama versio NT Rautasen Commodore 64-arkistosta
+## 3. Kasettilamerien hostaama versio NT Rautasen Commodore 64-arkistosta
 
 Aikanaan netissä palvelleen NT Rautasen Commodore 64 -arkiston sivulta löytyi toinen muokattu versio tästä pelistä. Arkisto löytyy nykyään [kasettilamerit.fi -sivulta](https://tietokonesivut.kasettilamerit.fi/commodore/archive/c64_tekstipelit.htm). Tämä versio pelistä ei ole alkuperäinen. Pelin muokkaaja on tuntematon ja tässä versiossa on itsepurkautuvasta pakkaajasta johtuva virhe, että peli kaatuu viimeistään lumiaurakohtaukseen.
 
@@ -33,7 +33,7 @@ Aikanaan netissä palvelleen NT Rautasen Commodore 64 -arkiston sivulta löytyi 
 - Lataa [kasettilamerit.prg](kasettilamerit.prg).
 - Lataa [kasettilamerit.seq](kasettilamerit.seq).
 
-## Pelin korjattu versio
+## 4. Pelin vuonna 2026 korjattu versio
 
 Muokkasin pelistä version, joka sisältää korjauksia pelin alkuperäisiin bugeihin. Ehkä tätä voi pitää jonkinlaisena "2026 remastered lite" -versiona. Tämä versio ei ole sinänsä pakollinen, pelin voi pelata läpi alkuperäiseltä `KASETTI 15` -versiolta, kun välttää kahta edellämainittua kriittistä bugia.
 
