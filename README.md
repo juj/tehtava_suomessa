@@ -1,0 +1,58 @@
+# Tehtävä Suomessa, James Bond
+
+Tämä repositorio sisältää Miikka Taurenin Commodore 64 -suomipelin ***Tehtävä Suomessa, James Bond*** arkistoituja tallenteita omilta C64-kaseteiltani.
+
+Lue koko tarina [Skrolli 2026.4](https://skrolli.fi/) -lehteen kirjoitetusta jutusta.
+
+## `KASETTI 15`
+
+Pelin `KASETTI 15` -versio on suurella todennäköisyydellä pelin alkuperäinen Miikka Taurenin kehittämä versio.
+
+- Pelaa [Tehtävä Suomessa, James Bond](player.html?kasetti_15.prg) -pelin KASETTI 15 -versiota.
+- Lataa [KASETTI 15.PRG](kasetti_15.prg).
+- Lataa [KASETTI 15.SEQ](kasetti_15.seq).
+
+Pelissä on kaksi kriittistä bugia, jotka aiheuttavat pelin sisäisen tilan sekoamisen. Spoilaamatta itse peliä, nämä bugit voi ohittaa seuraavasti:
+
+- Aina kun syötät komennon `BENSIINIASEMA`lla, paina tämän jälkeen kerran `I`-näppäintä.
+- Vältä syöttämästä komentoa `KATSO` kun tulet `TIENRISTEYS`-ruutuun. Komento vastaisi `TIELLA ON KYLTTI`.
+
+## `NAUHA 22`
+
+Pelin `NAUHA 22` -tallenne on Jani Niskasen tekemä muokkaus alkuperäisestä pelistä.
+
+- Pelaa [Tehtävä Suomessa, James Bond](player.html?nauha_22.prg) -pelin NAUHA 22 -tallennetta.
+- Lataa [NAUHA 22.PRG](nauha_22.prg).
+- Lataa [NAUHA 22.SEQ](nauha_22.seq).
+
+## Kasettilamerien hostaama versio NT Rautasen Commodore 64-arkistosta
+
+Aikanaan netissä palvelleen NT Rautasen Commodore 64 -arkiston sivulta löytyi toinen muokattu versio tästä pelistä. Arkisto löytyy nykyään [kasettilamerit.fi -sivulta](https://tietokonesivut.kasettilamerit.fi/commodore/archive/c64_tekstipelit.htm). Tämä versio pelistä ei ole alkuperäinen. Pelin muokkaaja on tuntematon ja tässä versiossa on itsepurkautuvasta pakkaajasta johtuva virhe, että peli kaatuu viimeistään lumiaurakohtaukseen.
+
+- Pelaa [Tehtävä Suomessa, James Bond](player.html?kasettilamerit.prg) -pelin kasettilamerit-tallennetta.
+- Lataa [kasettilamerit.prg](kasettilamerit.prg).
+- Lataa [kasettilamerit.seq](kasettilamerit.seq).
+
+## Pelin korjattu versio
+
+Muokkasin pelistä version, joka sisältää korjauksia pelin alkuperäisiin bugeihin. Ehkä tätä voi pitää jonkinlaisena "2026 remastered lite" -versiona. Tämä versio ei ole sinänsä pakollinen, pelin voi pelata läpi alkuperäiseltä `KASETTI 15` -versiolta, kun välttää kahta edellämainittua kriittistä bugia.
+
+- Pelaa [Tehtävä Suomessa, James Bond](player.html?007suomessa.prg) -pelin kasettilamerit-tallennetta.
+- Lataa [007suomessa.prg](007suomessa.prg).
+- Lataa [007suomessa.seq](007suomessa.seq).
+
+Tässä versiossa on seuraavia muutoksia: (vahvoja pelispoilereita)
+
+<details>
+<summary>Näytä kaikki korjaukset</summary>
+- Peli ei sekoa `BENSIINIASEMA`-ruudussa syötetyn komennon jälkeen.
+- Peli ei sekoa `TIENRISTEYS`-ruudussa syötetyn `KATSO`-komennon jälkeen.
+- Lumiaurat eivät ilmesty uudelleen kyseiseen ruutuun palatessa niistä selvitytymisen jälkeen, eikä `HEITA` -komento toista jo tuhottujen lumiaurojen räjäytystekstiä uudelleen.
+- Lumiaurakohtauksen jälkeisessä ruudussa viholliset eivät ilmesty uudelleen jokaisella kerralla ruutuun matkustaessa.
+- Patoruudusta ei pääse eteenpäin ennen kuin patoa virittävät pahikset on hoideltu. Tähän ruutuun on lisätty uusi teksti `TIE ON VEDEN ALLA`.
+- Kranaatin heitto (`HEITA`) ei onnistu enää kun kranaatit ovat loppu.
+- Lisätty rivinvaihto `"OSTA LIPPU ENSIN"`-tekstin perään tulostuksen yhtenäistämiseksi.
+- Poistettu pelin sisäisiä muuttujia, joilla ei ole vaikutusta pelissä.
+- Poistettu pelikoodista kommenttirivejä koodin pienentämiseksi.
+- Muokattu ampumisäänitehosten toistossa käytettyä ilmeisesti väärää äänikanavarekisterin asetusta.
+</details>

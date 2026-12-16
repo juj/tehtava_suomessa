@@ -1,0 +1,76 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Tehtävä Suomessa, James Bond</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #000; }
+  /* Fill the viewport; object-fit keeps the emulator's aspect ratio with black bars.
+     The canvas must not have border or padding (VICE.js requirement). */
+  #canvas { display: block; width: 100vw; height: 100vh; object-fit: contain;
+            border: 0 none; padding: 0; outline: none; background: #000; image-rendering: pixelated; }
+  /* Only shown if loading fails */
+  #status { position: fixed; left: 0; right: 0; bottom: 8px; text-align: center;
+            color: #f88; font: 13px sans-serif; }
+</style>
+</head>
+<body>
+<canvas id="canvas" tabindex="0" oncontextmenu="event.preventDefault()"></canvas>
+<div id="status"></div>
+
+<script>
+  var PRG_NAME = location.search.substr(1);
+  var statusEl = document.getElementById('status');
+  var canvas = document.getElementById('canvas');
+
+  function audioDetected() {
+    return typeof AudioContext === 'function' || typeof webkitAudioContext === 'function';
+  }
+
+  var Module = {
+    canvas: canvas,
+    // +VICIIdsize: render at native resolution (no doubled lines / scanlines; browser scales it up)
+    // -VICIIfilter 0: no CRT emulation filter
+    arguments: ['+VICIIdsize', '-VICIIfilter', '0', '-autostart', PRG_NAME].concat(
+      audioDetected() ? ['-soundsync', '0', '-soundrate', '22050', '-soundfragsize', '2'] : ['-sound']
+    ),
+    preRun: [function () {
+      // Hold startup until the PRG is fetched and placed in the emulator's virtual FS.
+      Module.addRunDependency('prg');
+      fetch(PRG_NAME)
+        .then(function (r) {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          return r.arrayBuffer();
+        })
+        .then(function (buf) {
+          FS.createDataFile('/', PRG_NAME, new Uint8Array(buf), true, true);
+          Module.removeRunDependency('prg');
+        })
+        .catch(function (e) {
+          statusEl.textContent = 'Failed to load ' + PRG_NAME + ': ' + e.message +
+            ' (serve this folder over HTTP, not file://)';
+        });
+    }],
+    print: function (t) { console.log(t); },
+    printErr: function (t) { console.warn(t); }
+  };
+
+  // Keep keystrokes from scrolling / triggering browser actions while playing.
+  var blockKeys = { ' ':1, ArrowUp:1, ArrowDown:1, ArrowLeft:1, ArrowRight:1, Tab:1, Backspace:1, F1:1, F3:1, F7:1 }; // F5 left out so page refresh works
+  window.addEventListener('keydown', function (e) {
+    if (blockKeys[e.key]) e.preventDefault();
+  }, true);
+
+  // Browsers keep audio suspended until a user gesture; resume on first interaction.
+  function resumeAudio() {
+    try {
+      if (typeof SDL !== 'undefined' && SDL.audioContext && SDL.audioContext.state === 'suspended') SDL.audioContext.resume();
+    } catch (e) {}
+  }
+  ['keydown', 'mousedown', 'touchstart'].forEach(function (ev) { window.addEventListener(ev, resumeAudio, true); });
+
+  window.addEventListener('load', function () { canvas.focus(); });
+</script>
+<script src="emulator/x64.js"></script>
+</body>
+</html>
