@@ -9,8 +9,8 @@ Lue koko tarina [Skrolli 2026.4](https://skrolli.fi/) -lehteen kirjoitetusta jut
 Pelin `KASETTI 15` -versio on suurella todennäköisyydellä pelin alkuperäinen Miikka Taurenin kehittämä versio.
 
 - Pelaa [Tehtävä Suomessa, James Bond](player.html?kasetti_15.prg) -pelin KASETTI 15 -versiota.
-- Lataa [KASETTI 15.PRG](kasetti_15.prg).
-- Lataa [KASETTI 15.SEQ](kasetti_15.seq).
+- Lataa [KASETTI 15.PRG](kasetti_15.prg). (Commodore 64 -ohjelma binäärimuodossa esim. VICE-emulaattoriin tai oikealle koneelle)
+- Lataa [KASETTI 15.SEQ](kasetti_15.seq). (BASIC-listaus PETSCII-formaatissa)
 
 Pelissä on kaksi kriittistä bugia, jotka aiheuttavat pelin sisäisen tilan sekoamisen. Spoilaamatta itse peliä, nämä bugit voi ohittaa seuraavasti:
 
