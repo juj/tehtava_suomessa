@@ -37,7 +37,7 @@ Aikanaan netissä palvelleen NT Rautasen Commodore 64 -arkiston sivulta löytyi 
 
 Muokkasin pelistä version, joka sisältää korjauksia pelin alkuperäisiin bugeihin. Ehkä tätä voi pitää jonkinlaisena "2026 remastered lite" -versiona. Tämä versio ei ole sinänsä pakollinen, pelin voi pelata läpi alkuperäiseltä `KASETTI 15` -versiolta, kun välttää kahta edellämainittua kriittistä bugia.
 
-- Pelaa [Tehtävä Suomessa, James Bond](player.html?007suomessa.prg) -pelin kasettilamerit-tallennetta.
+- Pelaa [Tehtävä Suomessa, James Bond](player.html?007suomessa.prg) -pelin vuonna 2026 bugikorjattua versiota.
 - Lataa [007suomessa.prg](007suomessa.prg).
 - Lataa [007suomessa.seq](007suomessa.seq).
 
