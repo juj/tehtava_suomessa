@@ -11,7 +11,7 @@ Lue koko tarina [Skrolli 2026.4](https://skrolli.fi/) -lehteen kirjoitetusta jut
 
 ## 1. `KASETTI 15`
 
-![Miikka Tauren](img/miikka_tauren.png)
+<img src="img/miikka_tauren.png" alt="Miikka Tauren" width="300">
 
 Pelin `KASETTI 15` -versio on Miikka Taurenin kehittämä pelin alkuperäinen versio.
 
@@ -26,7 +26,7 @@ Pelissä on kaksi kriittistä bugia, jotka aiheuttavat pelin sisäisen tilan sek
 
 ## 2. `NAUHA 22`
 
-![Jani Niskanen](img/jani_niskanen.png)
+<img src="img/jani_niskanen.png" alt="Jani Niskanen" width="300">
 
 Pelin `NAUHA 22` -tallenne on Jani Niskasen tekemä muokkaus alkuperäisestä pelistä.
 
