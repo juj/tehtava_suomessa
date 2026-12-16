@@ -1,4 +1,5 @@
-![alkuteksti](img/alkuteksti.png) ![bond_saab](img/bond_saab.png)
+<img src="img/alkuteksti.png" alt="alkuteksti" width="400">
+<img src="img/bond_saab.png" alt="bond_saab" width="400">
 
 # Tehtävä Suomessa, James Bond
 
