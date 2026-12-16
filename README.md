@@ -1,3 +1,5 @@
+![alkuteksti](img/alkuteksti.png) ![bond_saab](img/bond_saab.png)
+
 # Tehtävä Suomessa, James Bond
 
 Tämä repositorio sisältää Miikka Taurenin Commodore 64 -suomipelin ***Tehtävä Suomessa, James Bond*** arkistoituja tallenteita omilta C64-kaseteiltani.
@@ -6,7 +8,9 @@ Lue koko tarina [Skrolli 2026.4](https://skrolli.fi/) -lehteen kirjoitetusta jut
 
 ## 1. `KASETTI 15`
 
-Pelin `KASETTI 15` -versio on suurella todennäköisyydellä pelin alkuperäinen Miikka Taurenin kehittämä versio.
+![Miikka Tauren](img/miikka_tauren.png)
+
+Pelin `KASETTI 15` -versio on Miikka Taurenin kehittämä pelin alkuperäinen versio.
 
 - Pelaa [Tehtävä Suomessa, James Bond](player.html?kasetti_15.prg) -pelin KASETTI 15 -versiota.
 - Lataa [KASETTI 15.PRG](kasetti_15.prg). (Commodore 64 -ohjelma binäärimuodossa esim. VICE-emulaattoriin tai oikealle koneelle)
@@ -18,6 +22,8 @@ Pelissä on kaksi kriittistä bugia, jotka aiheuttavat pelin sisäisen tilan sek
 - Vältä syöttämästä komentoa `KATSO` kun tulet `TIENRISTEYS`-ruutuun. Komento vastaisi `TIELLA ON KYLTTI`.
 
 ## 2. `NAUHA 22`
+
+![Jani Niskanen](img/jani_niskanen.png)
 
 Pelin `NAUHA 22` -tallenne on Jani Niskasen tekemä muokkaus alkuperäisestä pelistä.
 
@@ -50,7 +56,7 @@ Tässä versiossa on seuraavia muutoksia: (vahvoja pelispoilereita)
 - Peli ei sekoa `TIENRISTEYS`-ruudussa syötetyn `KATSO`-komennon jälkeen.
 - Lumiaurat eivät ilmesty uudelleen kyseiseen ruutuun palatessa niistä selvitytymisen jälkeen, eikä `HEITA` -komento toista jo tuhottujen lumiaurojen räjäytystekstiä uudelleen.
 - Lumiaurakohtauksen jälkeisessä ruudussa viholliset eivät ilmesty uudelleen jokaisella kerralla ruutuun matkustaessa.
-- Patoruudusta ei pääse eteenpäin ennen kuin patoa virittävät pahikset on hoideltu. Tähän ruutuun on lisätty uusi teksti `TIE ON VEDEN ALLA`.
+- Patoruudusta ei pääse eteenpäin ennen kuin patoa virittävät pahikset on hoideltu. Tähän ruutuun on lisätty uusi teksti `"TIE ON VEDEN ALLA"`.
 - Kranaatin heitto (`HEITA`) ei onnistu enää kun kranaatit ovat loppu.
 - Lisätty rivinvaihto `"OSTA LIPPU ENSIN"`-tekstin perään tulostuksen yhtenäistämiseksi.
 - Poistettu pelin sisäisiä muuttujia, joilla ei ole vaikutusta pelissä.
