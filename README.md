@@ -20,7 +20,7 @@ Lue koko tarina [Skrolli 2026.4](https://skrolli.fi/) -lehteen kirjoitetusta jut
 
 Pelin `KASETTI 15` -versio on Miikka Taurenin kehittämä pelin alkuperäinen versio.
 
-- Pelaa [Tehtävä Suomessa, James Bond](player.html?kasetti_15.prg) -pelin KASETTI 15 -versiota.
+- Pelaa [Tehtävä Suomessa, James Bond](https://juj.github.io/tehtava_suomessa/player.html?kasetti_15.prg) -pelin KASETTI 15 -versiota.
 - Lataa [KASETTI 15.PRG](kasetti_15.prg). (Commodore 64 -ohjelma binäärimuodossa esim. VICE-emulaattoriin tai oikealle koneelle)
 - Lataa [KASETTI 15.SEQ](kasetti_15.seq). (BASIC-listaus PETSCII-formaatissa)
 
@@ -35,7 +35,7 @@ Pelissä on kaksi kriittistä bugia, jotka aiheuttavat pelin sisäisen tilan sek
 
 Pelin `NAUHA 22` -tallenne on Jani Niskasen tekemä muokkaus alkuperäisestä pelistä.
 
-- Pelaa [Tehtävä Suomessa, James Bond](player.html?nauha_22.prg) -pelin NAUHA 22 -tallennetta.
+- Pelaa [Tehtävä Suomessa, James Bond](https://juj.github.io/tehtava_suomessa/player.html?nauha_22.prg) -pelin NAUHA 22 -tallennetta.
 - Lataa [NAUHA 22.PRG](nauha_22.prg).
 - Lataa [NAUHA 22.SEQ](nauha_22.seq).
 
@@ -43,7 +43,7 @@ Pelin `NAUHA 22` -tallenne on Jani Niskasen tekemä muokkaus alkuperäisestä pe
 
 Aikanaan netissä palvelleen NT Rautasen Commodore 64 -arkiston sivulta löytyi toinen muokattu versio tästä pelistä. Arkisto löytyy nykyään [kasettilamerit.fi -sivulta](https://tietokonesivut.kasettilamerit.fi/commodore/archive/c64_tekstipelit.htm). Tämä versio pelistä ei ole alkuperäinen. Pelin muokkaaja on tuntematon ja tässä versiossa on itsepurkautuvasta pakkaajasta johtuva virhe, että peli kaatuu viimeistään lumiaurakohtaukseen.
 
-- Pelaa [Tehtävä Suomessa, James Bond](player.html?kasettilamerit.prg) -pelin kasettilamerit-tallennetta.
+- Pelaa [Tehtävä Suomessa, James Bond](https://juj.github.io/tehtava_suomessa/player.html?kasettilamerit.prg) -pelin kasettilamerit-tallennetta.
 - Lataa [kasettilamerit.prg](kasettilamerit.prg).
 - Lataa [kasettilamerit.seq](kasettilamerit.seq).
 
@@ -51,7 +51,7 @@ Aikanaan netissä palvelleen NT Rautasen Commodore 64 -arkiston sivulta löytyi 
 
 Muokkasin pelistä version, joka sisältää korjauksia pelin alkuperäisiin bugeihin. Ehkä tätä voi pitää jonkinlaisena "2026 remastered lite" -versiona. Tämä versio ei ole sinänsä pakollinen, pelin voi pelata läpi alkuperäiseltä `KASETTI 15` -versiolta, kun välttää kahta edellämainittua kriittistä bugia.
 
-- Pelaa [Tehtävä Suomessa, James Bond](player.html?007suomessa.prg) -pelin vuonna 2026 bugikorjattua versiota.
+- Pelaa [Tehtävä Suomessa, James Bond](https://juj.github.io/tehtava_suomessa/player.html?007suomessa.prg) -pelin vuonna 2026 bugikorjattua versiota.
 - Lataa [007suomessa.prg](007suomessa.prg).
 - Lataa [007suomessa.seq](007suomessa.seq).
 
