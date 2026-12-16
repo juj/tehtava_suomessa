@@ -41,6 +41,8 @@ Pelin `NAUHA 22` -tallenne on Jani Niskasen tekemä muokkaus alkuperäisestä pe
 
 ## 3. Kasettilamerien ylläpitämä versio NT Rautasen Commodore 64-arkistosta
 
+<img src="img/out_of_memory.png" alt="out_of_memory" width="300">
+
 Aikanaan netissä palvelleen NT Rautasen Commodore 64 -arkiston sivulta löytyi toinen muokattu versio tästä pelistä. Arkisto löytyy nykyään [kasettilamerit.fi -sivulta](https://tietokonesivut.kasettilamerit.fi/commodore/archive/c64_tekstipelit.htm). Tämä versio pelistä ei ole alkuperäinen. Pelin muokkaaja on tuntematon ja tässä versiossa on itsepurkautuvasta pakkaajasta johtuva virhe, että peli kaatuu viimeistään lumiaurakohtaukseen.
 
 - Pelaa [Tehtävä Suomessa, James Bond](https://juj.github.io/tehtava_suomessa/player.html?kasettilamerit.prg) -pelin kasettilamerit-tallennetta.
