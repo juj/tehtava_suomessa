@@ -45,6 +45,7 @@ Tässä versiossa on seuraavia muutoksia: (vahvoja pelispoilereita)
 
 <details>
 <summary>Näytä kaikki korjaukset</summary>
+
 - Peli ei sekoa `BENSIINIASEMA`-ruudussa syötetyn komennon jälkeen.
 - Peli ei sekoa `TIENRISTEYS`-ruudussa syötetyn `KATSO`-komennon jälkeen.
 - Lumiaurat eivät ilmesty uudelleen kyseiseen ruutuun palatessa niistä selvitytymisen jälkeen, eikä `HEITA` -komento toista jo tuhottujen lumiaurojen räjäytystekstiä uudelleen.
@@ -55,4 +56,5 @@ Tässä versiossa on seuraavia muutoksia: (vahvoja pelispoilereita)
 - Poistettu pelin sisäisiä muuttujia, joilla ei ole vaikutusta pelissä.
 - Poistettu pelikoodista kommenttirivejä koodin pienentämiseksi.
 - Muokattu ampumisäänitehosten toistossa käytettyä ilmeisesti väärää äänikanavarekisterin asetusta.
+
 </details>
