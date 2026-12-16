@@ -1,5 +1,7 @@
-<img src="img/alkuteksti.png" alt="alkuteksti" width="400">
-<img src="img/bond_saab.png" alt="bond_saab" width="400">
+<p align='center'>
+  <img src="img/alkuteksti.png" alt="alkuteksti" width="300">
+  <img src="img/bond_saab.png" alt="bond_saab" width="300">
+</p>
 
 # Tehtävä Suomessa, James Bond
 
