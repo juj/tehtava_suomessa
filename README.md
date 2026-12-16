@@ -7,6 +7,11 @@
 
 Tämä repositorio sisältää Miikka Taurenin Commodore 64 -suomipelin ***Tehtävä Suomessa, James Bond*** arkistoituja tallenteita omilta C64-kaseteiltani.
 
+<p align='center'>
+  <img src="img/bond-etukansi.png" alt="bond-etukansi" width="300">
+  <img src="img/bond-takakansi.png" alt="bond-takakansi" width="300">
+</p>
+
 Lue koko tarina [Skrolli 2026.4](https://skrolli.fi/) -lehteen kirjoitetusta jutusta.
 
 ## 1. `KASETTI 15`
@@ -34,7 +39,7 @@ Pelin `NAUHA 22` -tallenne on Jani Niskasen tekemä muokkaus alkuperäisestä pe
 - Lataa [NAUHA 22.PRG](nauha_22.prg).
 - Lataa [NAUHA 22.SEQ](nauha_22.seq).
 
-## 3. Kasettilamerien hostaama versio NT Rautasen Commodore 64-arkistosta
+## 3. Kasettilamerien ylläpitämä versio NT Rautasen Commodore 64-arkistosta
 
 Aikanaan netissä palvelleen NT Rautasen Commodore 64 -arkiston sivulta löytyi toinen muokattu versio tästä pelistä. Arkisto löytyy nykyään [kasettilamerit.fi -sivulta](https://tietokonesivut.kasettilamerit.fi/commodore/archive/c64_tekstipelit.htm). Tämä versio pelistä ei ole alkuperäinen. Pelin muokkaaja on tuntematon ja tässä versiossa on itsepurkautuvasta pakkaajasta johtuva virhe, että peli kaatuu viimeistään lumiaurakohtaukseen.
 
