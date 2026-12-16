@@ -12,16 +12,25 @@
   /* Only shown if loading fails */
   #status { position: fixed; left: 0; right: 0; bottom: 8px; text-align: center;
             color: #f88; font: 13px sans-serif; }
+  /* C64 style start screen. Shown until the user clicks, which also unlocks audio. */
+  #start { position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center;
+           background: #352879; cursor: pointer; }
+  #start div { color: #6c5eb5; background: #352879; font: 28px/1.4 "Courier New", monospace;
+               text-align: center; padding: 16px; user-select: none; }
+  #start .cursor { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
 </style>
 </head>
 <body>
 <canvas id="canvas" tabindex="0" oncontextmenu="event.preventDefault()"></canvas>
 <div id="status"></div>
+<div id="start"><div>Paina hiiren näppäintä aloittaaksesi <span class="cursor">&#9608;</span></div></div>
 
 <script>
   var PRG_NAME = location.search.substr(1);
   var statusEl = document.getElementById('status');
   var canvas = document.getElementById('canvas');
+  var startEl = document.getElementById('start');
 
   function audioDetected() {
     return typeof AudioContext === 'function' || typeof webkitAudioContext === 'function';
@@ -69,8 +78,26 @@
   }
   ['keydown', 'mousedown', 'touchstart'].forEach(function (ev) { window.addEventListener(ev, resumeAudio, true); });
 
-  window.addEventListener('load', function () { canvas.focus(); });
+  // The emulator is loaded only after the user clicks the start screen. A user gesture
+  // is required before browsers allow audio, so unlock it here, then start the emulator.
+  var started = false;
+  function startGame(e) {
+    if (started) return;
+    started = true;
+    if (e) e.preventDefault();
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (AC) new AC().resume();
+    } catch (err) {}
+    startEl.parentNode.removeChild(startEl);
+    var s = document.createElement('script');
+    s.src = 'emulator/x64.js';
+    document.body.appendChild(s);
+    canvas.focus();
+  }
+  startEl.addEventListener('mousedown', startGame);
+  startEl.addEventListener('touchstart', startGame);
+  window.addEventListener('keydown', startGame, { once: true });
 </script>
-<script src="emulator/x64.js"></script>
 </body>
 </html>
